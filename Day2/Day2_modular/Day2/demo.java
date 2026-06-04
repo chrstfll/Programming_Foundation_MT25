@@ -1,0 +1,11 @@
+package Day2;
+
+public class demo {
+    public static void main(String[] args) {
+    
+
+        //exception handling / eror handling
+        // try 
+        // catch
+    }
+}
